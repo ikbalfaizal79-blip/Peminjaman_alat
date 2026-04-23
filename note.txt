@@ -1,0 +1,8 @@
+admin
+12345678
+
+peminjam
+12345678
+
+petugas
+12345678
